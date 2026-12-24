@@ -1,6 +1,6 @@
 # SiLM 多视场配准 / Multi-FOV registration for modulated SMLM (SiLM)
 
-本仓库是论文《调制型SMLM多通道配准》（光学学报，修改稿）的仿真与方法对比代码，包括：
+本仓库是论文《调制型SMLM多通道配准》的仿真与方法对比代码，包括：
 
 - SiLM 三视场图像仿真（正弦调制照明，三相位，128 × 128 像素）；
 - 四种配准方法：经典点配对、定位精度加权的 GMM，以及两种深度学习网络（单帧网络、200 帧网络）；
@@ -221,4 +221,4 @@ $$E(\mathbf q) = -\sum_f\sum_{j\in\mathcal M_f}\sum_{i\in\mathcal R_f}\exp\left[
 
 > 周天顺, 李航锋, 汪唯. 调制型SMLM多通道配准[J]. 光学学报（修改中）.
 
-【许可证待定（例如 MIT），请在上传前补充 LICENSE 文件】
+
