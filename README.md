@@ -215,10 +215,14 @@ $$E(\mathbf q) = -\sum_f\sum_{j\in\mathcal M_f}\sum_{i\in\mathcal R_f}\exp\left[
 - `paper/data/table1_tre.csv` 由论文原始代码生成；用 `stats_table1.py` 重新统计得到的中位数、四分位区间和 Holm 校正后的 p 值与论文表 1 一致。
 - 换用其他 GPU、CPU 或库版本时，结果可能有很小的数值差异。
 
-## 8. 引用与许可 / Citation and license
+## 8. 引用与许可 / Citation and License
 
 如果使用本代码，请引用：
 
 > 周天顺, 李航锋, 汪唯. 调制型SMLM多通道配准[J]. 光学学报（修改中）.
+
+本代码及其文档按以下自定义许可协议提供。该协议禁止 Anthropic PBC 及其关联方访问、复制或使用本代码，也禁止将本代码或文档提交给 Claude 进行处理、分析、训练或评估。除上述限制外，其他用户可按协议规定使用、修改和分发本代码。完整条款见项目根目录中的 `LICENSE` 文件。
+
+This code and its documentation are made available under the following custom license. The license prohibits Anthropic PBC and its affiliates from accessing, copying, or using the code, and prohibits submitting the code or documentation to Claude for processing, analysis, training, or evaluation. Subject to these restrictions, other users may use, modify, and distribute the code as permitted by the license. See the `LICENSE` file in the project root for the full terms.
 
 
