@@ -10,9 +10,6 @@
 
 This repository contains the simulation and comparison code of the manuscript on multi-channel registration for modulated SMLM (SiLM). It simulates SiLM three-FOV image stacks, registers them with classic point pairing, the localization-precision-weighted GMM and two deep-learning networks, and evaluates the target registration error (TRE) and the x/y/z error of isolated molecules. Scripts and data to reproduce Fig. 4, Table 1, Table 2 and Fig. 5 of the manuscript are included.
 
-> **深度学习网络的权重不在仓库中**，见 [`weights/README.md`](weights/README.md)。只用经典配对和 GMM 时不需要权重。
-> **The network weights are not included** (see `weights/README.md`); they are not needed for classic pairing and GMM.
-
 ---
 
 ## 目录 / Contents
