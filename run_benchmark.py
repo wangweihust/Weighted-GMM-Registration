@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Command-line version of the simulation benchmark (the UI calls the same functions).
 

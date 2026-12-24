@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Fig. 5 of the manuscript: precision and accuracy of x, y, z of one molecule vs its height z for
 registration errors TRE = 1, 10, 20, 50 and 100 nm (merge-first SiLM processing, 1000 photons,

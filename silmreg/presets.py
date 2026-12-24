@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 The simulated conditions of the manuscript, with the seeds that produced its results.
 

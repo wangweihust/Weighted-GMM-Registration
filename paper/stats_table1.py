@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Statistics of Fig. 4 / Table 1: median [interquartile range] of the TRE and paired tests.
 

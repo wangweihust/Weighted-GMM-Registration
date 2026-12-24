@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Fair benchmark of multi-channel registration for modulated SMLM (SiLM)
 =====================================================================

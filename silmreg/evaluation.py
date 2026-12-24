@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 x, y, z localization error of isolated molecules after registration.
 

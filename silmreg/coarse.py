@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Coarse registration from the two point clouds (no manual step in the simulations).
 

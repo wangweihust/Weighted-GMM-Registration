@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Precision and accuracy of x, y, z localization of ONE molecule versus its height z for several
 registration errors, with the "merge first" processing used for SiLM data:

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Re-runs the 13 simulated conditions of Fig. 4 / Table 1 of the manuscript with the original
 seeds (20 repetitions x 2 moving FOVs = 40 TRE values per method and condition).

@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Classic point pairing: coarse candidates -> same-frame candidate pairs (radius 3 px)
 -> RANSAC similarity (OpenCV estimateAffinePartial2D, threshold 0.5 px)

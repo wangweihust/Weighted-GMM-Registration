@@ -1,3 +1,4 @@
+# Authors: Hangfeng, Wei
 """
 所有可调参数。训练前请按你的实验条件修改 SimConfig（或写一个 JSON，见 configs/）。
 关键原则：仿真越接近真实数据（光子数、背景、PSF 宽度、分子密度、配准范围、相机噪声），

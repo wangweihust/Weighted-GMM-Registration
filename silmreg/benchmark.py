@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Simulation benchmark: registration error (TRE) and x/y/z localization error of the methods.
 

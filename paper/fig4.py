@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Fig. 4 of the manuscript: TRE of the four methods vs molecule density (a), photons per
 molecule (b) and modulation depth (c). Dots: one moving FOV each (n = 40); black bar: median;

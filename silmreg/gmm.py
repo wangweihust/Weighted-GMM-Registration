@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Localization-precision-weighted Gaussian mixture model (GMM) registration (manuscript Eq. 1-2).
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 图形界面：调制型 SMLM（SiLM）多视场配准方法的仿真对比
 GUI for the simulation comparison of multi-FOV registration methods for SiLM data.

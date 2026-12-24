@@ -1,3 +1,4 @@
+# Authors: Hangfeng, Wei
 """
 模型：
   1) Detector    —— DECODE 风格逐像素检测网络，三个 FOV 共享权重。

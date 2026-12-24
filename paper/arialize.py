@@ -1,3 +1,4 @@
+# Authors: Hangfeng, Wei
 """Optional helper. Rename embedded Liberation Sans fonts in a matplotlib PDF to the Arial PostScript names.
 Liberation Sans is metric-compatible with Arial, so Illustrator on Windows maps the text to the
 installed Arial and keeps it editable (no missing-font highlight)."""

@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """Joint 200-frame registration network: per-frame evidence is encoded by the CNN and
 mean-pooled over the frames BEFORE the regression head (no parameter averaging)."""
 import math

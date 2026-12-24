@@ -1,3 +1,4 @@
+# Authors: Hangfeng, Wei
 """
 配准参数 <-> 仿射矩阵 的工具函数（全部可微，支持 batch）。
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Table 2 of the manuscript (ablation of precision weighting and soft correspondence) from the
 output of registration_benchmark.py:

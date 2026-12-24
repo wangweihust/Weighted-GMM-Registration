@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Single-molecule detection and localization used by classic pairing and by the GMM.
 

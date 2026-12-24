@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+# Authors: Hangfeng, Wei
 """
 Loading the two trained networks and estimating the transforms from simulated images.
 

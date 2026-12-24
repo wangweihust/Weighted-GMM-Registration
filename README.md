@@ -1,5 +1,7 @@
 # SiLM 多视场配准 / Multi-FOV registration for modulated SMLM (SiLM)
 
+作者 / Authors: Hangfeng, Wei
+
 本仓库是论文《调制型SMLM多通道配准》的仿真与方法对比代码，包括：
 
 - SiLM 三视场图像仿真（正弦调制照明，三相位，128 × 128 像素）；
