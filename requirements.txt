@@ -1,0 +1,9 @@
+numpy>=1.23
+scipy>=1.10
+pandas>=1.5
+torch>=2.0
+opencv-python>=4.7
+matplotlib>=3.6
+pillow>=9.0
+# optional: combined Fig. 4 PDF and Illustrator .ai output
+pypdf>=3.0
